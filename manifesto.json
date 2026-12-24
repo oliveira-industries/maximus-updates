@@ -1,0 +1,40 @@
+{
+ "jogo": "MAXIMUS PARK",
+ "canal": "godot",
+ "versao": "2.0.0",
+ "notas": [
+  "Capitulo 1 na Godot 3.6.1 GLES2: Otto e Crock novos no Blender, pele de polvo/crocodilo, dano separado, jumpscare, silencio."
+ ],
+ "arquivo": "MaximusPark.pck",
+ "sha256": "d4948ee3ef5e4fafa91a2e5135345944a8d720ad2d54eb299971ec23b3059c11",
+ "tamanho": 35816688,
+ "partes": [
+  "atualizacao/v2.0.0/parte-001.txt",
+  "atualizacao/v2.0.0/parte-002.txt",
+  "atualizacao/v2.0.0/parte-003.txt",
+  "atualizacao/v2.0.0/parte-004.txt",
+  "atualizacao/v2.0.0/parte-005.txt",
+  "atualizacao/v2.0.0/parte-006.txt",
+  "atualizacao/v2.0.0/parte-007.txt",
+  "atualizacao/v2.0.0/parte-008.txt",
+  "atualizacao/v2.0.0/parte-009.txt",
+  "atualizacao/v2.0.0/parte-010.txt",
+  "atualizacao/v2.0.0/parte-011.txt",
+  "atualizacao/v2.0.0/parte-012.txt",
+  "atualizacao/v2.0.0/parte-013.txt",
+  "atualizacao/v2.0.0/parte-014.txt",
+  "atualizacao/v2.0.0/parte-015.txt",
+  "atualizacao/v2.0.0/parte-016.txt",
+  "atualizacao/v2.0.0/parte-017.txt",
+  "atualizacao/v2.0.0/parte-018.txt",
+  "atualizacao/v2.0.0/parte-019.txt",
+  "atualizacao/v2.0.0/parte-020.txt",
+  "atualizacao/v2.0.0/parte-021.txt",
+  "atualizacao/v2.0.0/parte-022.txt",
+  "atualizacao/v2.0.0/parte-023.txt",
+  "atualizacao/v2.0.0/parte-024.txt"
+ ],
+ "requer_instalador": false,
+ "exe_versao_minima": "2.0.0",
+ "publicado_em": "2026-12-24"
+}

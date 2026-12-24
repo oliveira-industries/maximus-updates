@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAXIMUS PARK — Capítulo 1: Otto e Crock</title>
+<meta name="description" content="MAXIMUS PARK, jogo de terror 3D em primeira pessoa para Windows. Capítulo 1: Otto e Crock. Criador e diretor: Artur Oliveira, Oliveira Industries.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icone.png">
+<style>
+  /* Cartaz de parque gasto: papel encardido, carimbo, máquina de
+     escrever. Sem degradê tecnológico, sem cartão arredondado. */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 14px 44px;
+    background: #171410; color: #3a2c1c;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  .folha {
+    max-width: 980px; margin: 0 auto; background: #d8c9a3;
+    border: 3px solid #6b5436; outline: 1px solid #a98d5f;
+    outline-offset: -12px; padding: 44px 52px 36px;
+    box-shadow: 8px 10px 0 rgba(0,0,0,.45);
+  }
+  .carimbo {
+    display: inline-block; transform: rotate(-6deg);
+    border: 3px solid #a82c24; color: #a82c24; padding: 4px 14px;
+    font-family: "Courier New", Courier, monospace; font-weight: bold;
+    letter-spacing: 3px; font-size: 15px;
+  }
+  .topo { text-align: center; }
+  h1 {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 64px; letter-spacing: 6px; margin: 14px 0 2px;
+    color: #2e2113;
+  }
+  .capitulo {
+    font-family: "Courier New", Courier, monospace; font-size: 20px;
+    letter-spacing: 2px; color: #6b4a1f; margin: 0 0 6px;
+  }
+  .regua { border: 0; border-top: 4px solid #a82c24; width: 380px;
+           margin: 14px auto; }
+  .versao { font-family: "Courier New", Courier, monospace;
+            color: #6b5436; font-size: 15px; }
+  h2 {
+    font-family: "Courier New", Courier, monospace; font-size: 26px;
+    letter-spacing: 2px; color: #2e2113; margin: 40px 0 10px;
+    border-bottom: 2px solid #6b5436; padding-bottom: 6px;
+  }
+  p, li { font-size: 18px; line-height: 1.55; }
+  .maquina { font-family: "Courier New", Courier, monospace; }
+  /* botão de baixar em forma de ingresso picotado */
+  .ingresso {
+    display: flex; max-width: 640px; margin: 26px auto 8px;
+    background: #e4d6b0; border: 2px solid #6b5436; color: #2e2113;
+    text-decoration: none; box-shadow: 5px 6px 0 rgba(0,0,0,.35);
+  }
+  .ingresso .corpo { flex: 1; padding: 16px 22px; }
+  .ingresso .rotulo {
+    font-family: "Courier New", Courier, monospace; font-size: 13px;
+    letter-spacing: 3px; color: #6b5436;
+  }
+  .ingresso .acao {
+    font-family: "Courier New", Courier, monospace; font-weight: bold;
+    font-size: 26px; letter-spacing: 1px;
+  }
+  .ingresso .detalhe { font-size: 15px; color: #57432a; }
+  .ingresso .canhoto {
+    width: 128px; border-left: 3px dashed #6b5436; text-align: center;
+    padding: 16px 6px; font-family: "Courier New", Courier, monospace;
+  }
+  .ingresso .canhoto .v { font-size: 24px; font-weight: bold;
+                          color: #a82c24; }
+  .ingresso:hover { background: #ecdfba; }
+  .aviso {
+    border: 2px solid #a82c24; padding: 12px 18px; margin: 22px 0;
+    background: #e0d0a8; font-size: 16px; line-height: 1.5;
+  }
+  .aviso b { font-family: "Courier New", Courier, monospace;
+             letter-spacing: 1px; }
+  figure { margin: 0; }
+  .prints { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .prints figure, .personagem {
+    background: #cdbb90; border: 2px solid #6b5436; padding: 10px;
+  }
+  .prints img { width: 100%; display: block; border: 1px solid #6b5436; }
+  figcaption {
+    font-family: "Courier New", Courier, monospace; font-size: 14px;
+    color: #57432a; padding-top: 8px; text-align: center;
+  }
+  .personagens { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .personagem { text-align: center; }
+  .personagem img { max-height: 420px; max-width: 100%; background: #100d09;
+                    border: 1px solid #6b5436; }
+  .personagem h3 {
+    font-family: "Courier New", Courier, monospace; font-size: 28px;
+    letter-spacing: 4px; margin: 12px 0 4px; color: #2e2113;
+  }
+  .personagem p { margin: 4px 8px 8px; font-size: 16px; }
+  table.requisitos { width: 100%; border-collapse: collapse;
+                     font-family: "Courier New", Courier, monospace;
+                     font-size: 16px; }
+  table.requisitos td { padding: 7px 4px;
+                        border-bottom: 1px dotted #6b5436; }
+  table.requisitos td:first-child { color: #57432a; width: 42%; }
+  .controles { columns: 2; font-family: "Courier New", Courier, monospace;
+               font-size: 16px; line-height: 1.9; padding-left: 20px; }
+  .notas li { margin-bottom: 4px; }
+  footer {
+    margin-top: 44px; border-top: 2px solid #6b5436; padding-top: 16px;
+    text-align: center; font-family: "Courier New", Courier, monospace;
+    font-size: 15px; color: #57432a; line-height: 1.7;
+  }
+  @media (max-width: 720px) {
+    .folha { padding: 30px 22px 26px; }
+    h1 { font-size: 40px; }
+    .prints, .personagens { grid-template-columns: 1fr; }
+    .controles { columns: 1; }
+    .ingresso .canhoto { width: 96px; }
+  }
+</style>
+</head>
+<body>
+<script>
+  /* ================================================================
+     TROQUE AQUI o link de download quando publicar o instalador.
+     Padrão: página da versão mais recente no GitHub (Releases).
+     ================================================================ */
+  var LINK_DOWNLOAD = "https://github.com/oliveira-industries/maximus-updates/releases/latest";
+</script>
+
+<main class="folha">
+  <div class="topo">
+    <span class="carimbo">FECHADO</span>
+    <div><img src="icone.png" alt="Ícone oficial do MAXIMUS PARK: Maximus, o leão, com o tentáculo do Otto e a garra do Crock"
+         width="220" height="220"
+         style="border:3px solid #6b5436; margin-top:18px; background:#100d09"></div>
+    <h1>MAXIMUS PARK</h1>
+    <p class="capitulo">CAPÍTULO 1 — OTTO E CROCK</p>
+    <hr class="regua">
+    <p class="versao">Versão atual: v2.0.0 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; terror 3D em primeira pessoa</p>
+  </div>
+
+  <a class="ingresso" id="baixar" href="https://github.com/oliveira-industries/maximus-updates/releases/latest">
+    <span class="corpo">
+      <span class="rotulo">INGRESSO</span><br>
+      <span class="acao">BAIXAR O JOGO</span><br>
+      <span class="detalhe">Instalador para Windows, com janela própria. Não pede administrador. Instala uma vez: as atualizações chegam sozinhas ao abrir o jogo.</span>
+    </span>
+    <span class="canhoto">
+      MAXIMUS<br><span class="v">v2.0.0</span><br>PARK
+    </span>
+  </a>
+
+  <div class="aviso">
+    <b>AVISO DO WINDOWS:</b> o instalador não tem assinatura digital paga,
+    então o SmartScreen pode mostrar a tela “O Windows protegeu o
+    computador”. Para continuar a instalação, clique em “Mais informações”
+    e depois em “Executar assim mesmo”.
+  </div>
+
+  <h2>O JOGO</h2>
+  <p>O parque fechou, a energia caiu e o portão principal está trancado.
+  Você está dentro, à noite, com uma lanterna. Para sair, é preciso
+  restaurar a energia área por área — fusíveis na bilheteria, na
+  lanchonete e nos bastidores —, ler o quadro de avisos do escritório,
+  digitar o código no painel dos bastidores, ligar o gerador principal e
+  pegar a chave da saída na oficina.</p>
+  <p>Otto e Crock patrulham o parque. Eles enxergam a lanterna e ouvem os
+  passos: correr faz barulho, agachar quase não faz. No escuro e
+  agachado, você é mais difícil de notar.</p>
+  <p class="maquina">Capítulo 1 — Otto e Crock: disponível nesta versão.<br>
+  Capítulos 2 e 3: não disponíveis nesta versão.</p>
+
+  <h2>O PARQUE</h2>
+  <div class="prints">
+    <figure>
+      <img src="prints/carregamento.png" alt="Tela de carregamento do jogo, com o ingresso picotado"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Tela de carregamento</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/instalador.png" alt="Janela do instalador desenhado do MAXIMUS PARK"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Instalador</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/menu.png" alt="Tela inicial do MAXIMUS PARK"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Tela inicial</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/portao.png" alt="Portão principal do parque à noite"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Portão principal</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/carrossel.png" alt="Carrossel do parque à noite"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Carrossel</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/praca.png" alt="Praça central do parque à noite"
+           onerror="this.closest('figure').style.display='none'">
+      <figcaption>Praça central</figcaption>
+    </figure>
+  </div>
+
+  <h2>PERSONAGENS DO CAPÍTULO 1</h2>
+  <div class="personagens">
+    <div class="personagem">
+      <img src="personagens/otto.png" alt="Otto, polvo roxo de moletom branco e monóculo prateado">
+      <h3>OTTO</h3>
+      <p>Polvo roxo. Moletom branco e monóculo prateado. Capítulo 1.</p>
+    </div>
+    <div class="personagem">
+      <img src="personagens/crock.png" alt="Crock, crocodilo verde enorme de garras brancas longas">
+      <h3>CROCK</h3>
+      <p>Crocodilo verde. Garras brancas longas. Capítulo 1.</p>
+    </div>
+  </div>
+
+  <h2>COMO JOGAR</h2>
+  <ul class="controles">
+    <li>W A S D — andar</li>
+    <li>Mouse — olhar</li>
+    <li>Shift — correr (faz barulho)</li>
+    <li>Ctrl ou C — agachar (quase sem barulho)</li>
+    <li>E — interagir</li>
+    <li>F — lanterna</li>
+    <li>I ou Tab — inventário</li>
+    <li>Esc ou P — pausa</li>
+  </ul>
+
+  <h2>REQUISITOS</h2>
+  <table class="requisitos">
+    <tr><td>Sistema</td><td>Windows 10 (64 bits)</td></tr>
+    <tr><td>Processador</td><td>Intel Core i3-2310M ou equivalente</td></tr>
+    <tr><td>Memória</td><td>4 GB de RAM</td></tr>
+    <tr><td>Vídeo</td><td>Intel HD Graphics 3000 ou equivalente</td></tr>
+    <tr><td>Espaço livre</td><td>o instalador mostra o tamanho exato antes de instalar</td></tr>
+  </table>
+  <p>O jogo foi feito para rodar leve em computador modesto, no modo de
+  qualidade LEVE. A instalação fica em
+  <span class="maquina">%LOCALAPPDATA%\MaximusPark</span>, na pasta do
+  seu usuário, e não pede administrador. O progresso salvo fica em
+  <span class="maquina">%APPDATA%\Godot\app_userdata\MAXIMUS PARK</span>.</p>
+
+  <h2>ATUALIZAÇÕES</h2>
+  <p>Instala uma vez e pronto: ao abrir, o jogo verifica sozinho se há
+  versão nova. Havendo, ele baixa só o pacote do jogo, confere a
+  integridade (SHA-256), guarda cópia de segurança do pacote anterior e
+  aplica na reabertura. Se algo falhar, abre na versão atual. Sem
+  internet, abre direto. Você não precisa baixar o instalador de novo.</p>
+  <p class="maquina">Notas da v2.0.0:</p>
+  <ul class="notas">
+    <li>Jogo refeito na Godot 3.6, leve para computador modesto (i3 e Intel HD Graphics 3000).</li>
+    <li>Capítulo 1 — Otto e Crock: o parque à noite, em primeira pessoa.</li>
+    <li>Instalador desenhado, com atalhos e desinstalador registrados no Windows.</li>
+    <li>Atualização automática a partir desta versão: instala uma vez e o jogo se atualiza sozinho.</li>
+  </ul>
+
+  <footer>
+    Criador e diretor: Artur Oliveira — Oliveira Industries<br>
+    MAXIMUS PARK v2.0.0
+  </footer>
+</main>
+
+<script>
+  document.getElementById("baixar").href = LINK_DOWNLOAD;
+</script>
+</body>
+</html>
