@@ -127,7 +127,7 @@
      TROQUE AQUI o link de download quando publicar o instalador.
      Padrão: página da versão mais recente no GitHub (Releases).
      ================================================================ */
-  var LINK_DOWNLOAD = "https://muse.ai/files/865387229983203/1136773336077515/qhlth6eg9bzcn7mwtsljujz4/MaximusPark-Instalador.exe";
+  var LINK_DOWNLOAD = "https://muse.ai/files/865387229983203/1161770446756610/06ot2kc5waxu1q8sp3jcgtrw/MaximusPark-Instalador.exe";
 </script>
 
 <main class="folha">
@@ -139,26 +139,19 @@
     <h1>MAXIMUS PARK</h1>
     <p class="capitulo">CAPÍTULO 1 — OTTO E CROCK</p>
     <hr class="regua">
-    <p class="versao">Versão atual: v2.1.1 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; terror 3D em primeira pessoa</p>
+    <p class="versao">Versão atual: v2.2.0 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; terror 3D em primeira pessoa</p>
   </div>
 
-  <a class="ingresso" id="baixar" href="https://muse.ai/files/865387229983203/1136773336077515/qhlth6eg9bzcn7mwtsljujz4/MaximusPark-Instalador.exe">
+  <a class="ingresso" id="baixar" href="https://muse.ai/files/865387229983203/1161770446756610/06ot2kc5waxu1q8sp3jcgtrw/MaximusPark-Instalador.exe">
     <span class="corpo">
       <span class="rotulo">INGRESSO</span><br>
       <span class="acao">BAIXAR O JOGO</span><br>
-      <span class="detalhe">Instalador para Windows, com janela própria. Não pede administrador.</span>
+      <span class="detalhe">Instalador para Windows, com janela própria. Não pede administrador. Instala uma vez: as atualizações chegam sozinhas ao abrir o jogo. Link válido até 27/12/2026 às 11:34 (horário de Brasília).</span>
     </span>
     <span class="canhoto">
-      MAXIMUS<br><span class="v">v2.1.1</span><br>PARK
+      MAXIMUS<br><span class="v">v2.2.0</span><br>PARK
     </span>
   </a>
-
-  <div class="aviso">
-    <b>VALIDADE DO LINK:</b> este link de download vale até
-    27/12/2026 às 11:22 (horário de Brasília). Depois disso ele expira;
-    quem já instalou não perde nada — o jogo instalado se atualiza
-    sozinho pelo GitHub, sem baixar instalador de novo.
-  </div>
 
   <div class="aviso">
     <b>AVISO DO WINDOWS:</b> o instalador não tem assinatura digital paga,
@@ -168,12 +161,15 @@
   </div>
 
   <h2>O JOGO</h2>
-  <p>Uma notícia antiga em VHS anuncia o fechamento do parque. Anos
-  depois, seu carro quebra à noite bem em frente ao portão trancado.
-  Para saber o que aconteceu lá dentro, é preciso invadir — sem dicas,
-  descobrindo sozinho o que fazer, só com uma lanterna.</p>
-  <p>Otto e Crock estão no parque. Nem tudo que parece estátua continua
-  parado depois que a energia volta.</p>
+  <p>O parque fechou, a energia caiu e o portão principal está trancado.
+  Você está dentro, à noite, com uma lanterna. Para sair, é preciso
+  restaurar a energia área por área — fusíveis na bilheteria, na
+  lanchonete e nos bastidores —, ler o quadro de avisos do escritório,
+  digitar o código no painel dos bastidores, ligar o gerador principal e
+  pegar a chave da saída na oficina.</p>
+  <p>Otto e Crock patrulham o parque. Eles enxergam a lanterna e ouvem os
+  passos: correr faz barulho, agachar quase não faz. No escuro e
+  agachado, você é mais difícil de notar.</p>
   <p class="maquina">Capítulo 1 — Otto e Crock: disponível nesta versão.<br>
   Capítulos 2 e 3: não disponíveis nesta versão.</p>
 
@@ -240,33 +236,34 @@
   <h2>REQUISITOS</h2>
   <table class="requisitos">
     <tr><td>Sistema</td><td>Windows 10 (64 bits)</td></tr>
-    <tr><td>Processador</td><td>Intel Core i3 ou equivalente</td></tr>
+    <tr><td>Processador</td><td>Intel Core i3-2310M ou equivalente</td></tr>
     <tr><td>Memória</td><td>4 GB de RAM</td></tr>
-    <tr><td>Vídeo</td><td>Intel HD Graphics 3000 ou equivalente (OpenGL 2.1)</td></tr>
-    <tr><td>Espaço livre</td><td>cerca de 200 MB</td></tr>
+    <tr><td>Vídeo</td><td>Intel HD Graphics 3000 ou equivalente</td></tr>
+    <tr><td>Espaço livre</td><td>o instalador mostra o tamanho exato antes de instalar</td></tr>
   </table>
   <p>O jogo foi feito para rodar leve em computador modesto, no modo de
-  qualidade LEVE. A instalação fica na pasta do seu usuário e não pede
-  administrador. O progresso salvo fica em
-  <span class="maquina">%APPDATA%\MaximusPark</span>.</p>
+  qualidade LEVE. A instalação fica em
+  <span class="maquina">%LOCALAPPDATA%\MaximusPark</span>, na pasta do
+  seu usuário, e não pede administrador. O progresso salvo fica em
+  <span class="maquina">%APPDATA%\Godot\app_userdata\MAXIMUS PARK</span>.</p>
 
   <h2>ATUALIZAÇÕES</h2>
-  <p>Instale uma vez e nunca mais baixe instalador: o jogo verifica o
-  GitHub ao abrir, ao voltar ao menu e de tempos em tempos, baixa a
-  versão nova mostrando o progresso, confere a integridade e reabre já
-  atualizado. O que está publicado é o que roda. Sem internet, abre
-  direto na versão instalada.</p>
-  <p class="maquina">Notas da v2.1.1:</p>
+  <p>Instala uma vez e pronto: ao abrir, o jogo verifica sozinho se há
+  versão nova. Havendo, ele baixa só o pacote do jogo, confere a
+  integridade (SHA-256), guarda cópia de segurança do pacote anterior e
+  aplica na reabertura. Se algo falhar, abre na versão atual. Sem
+  internet, abre direto. Você não precisa baixar o instalador de novo.</p>
+  <p class="maquina">Notas da v2.2.0:</p>
   <ul class="notas">
-    <li>Capítulo 1 refeito: notícia VHS dublada, carro quebra em frente ao parque, invasão sem dicas.</li>
-    <li>Otto estátua que some e passa a seguir; Crock mais para dentro; final no limbo.</li>
-    <li>Atualização visível ao abrir, com nova tentativa quando a rede falha — o que está no GitHub é o que roda.</li>
-    <li>Lanterna acesa desde o início, jumpscare com fim garantido e opção de brilho.</li>
+    <li>Sem música: a notícia tem só a voz do âncora e chiado de fita; o parque é ambientação e silêncio.</li>
+    <li>Parque com planta: avenida principal, praça central e áreas nomeadas com placas.</li>
+    <li>Cutscene dirigindo em primeira pessoa, dentro do carro, até ele quebrar em frente ao parque.</li>
+    <li>Portão com corrente e cadeado sólidos: a entrada é só pela brecha da cerca.</li>
   </ul>
 
   <footer>
     Criador e diretor: Artur Oliveira — Oliveira Industries<br>
-    MAXIMUS PARK v2.1.1
+    MAXIMUS PARK v2.2.0
   </footer>
 </main>
 
